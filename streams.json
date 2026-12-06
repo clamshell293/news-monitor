@@ -21,7 +21,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-05T23:30:44.102479Z"
+    "last_search": "2026-12-06T14:01:06.697352Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "CPNm4vToDYk",
+    "video_id": "ZWW3FggNNEM",
     "status": "live",
-    "video_title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（12月6日）｜TBS NEWS DIG",
-    "last_search": "2026-12-06T04:29:28.403222Z"
+    "video_title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月6日）｜TBS NEWS DIG",
+    "last_search": "2026-12-06T14:01:07.108037Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-06T04:29:28.589071Z"
+    "last_search": "2026-12-06T14:01:07.235326Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -102,22 +102,22 @@
     "last_search": "2026-12-05T23:30:44.463036Z"
   },
   "sbs-kr": {
-    "video_id": "OZniVrQt7BA",
+    "video_id": "i-6IfWoaCpE",
     "status": "live",
     "video_title": "[🔴LIVE] 정청래 전 민주당 대표 기자회견 / SBS 실시간 라이브",
-    "last_search": "2026-12-06T04:29:29.125972Z"
+    "last_search": "2026-12-06T14:01:07.510571Z"
   },
   "abs-cbn": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-06T04:29:29.312422Z"
+    "last_search": "2026-12-06T14:01:07.675364Z"
   },
   "gma": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-06T04:29:29.506445Z"
+    "last_search": "2026-12-06T14:01:07.886799Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-06T04:29:29.675459Z"
+    "last_search": "2026-12-06T14:01:08.035296Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
