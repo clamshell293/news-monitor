@@ -36,9 +36,9 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "gCbe-Yd6jxk",
-    "status": "live",
-    "video_title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月7日）｜TBS NEWS DIG",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-06T22:06:57.839964Z"
   },
   "ann": {
@@ -50,7 +50,7 @@
   "global": {
     "video_id": "Y8eZYHy8BDc",
     "status": "live",
-    "video_title": "【教父難堪】直播全球放送!參議員酸黃仁勳太過天真「你覺得貓王還活著嗎?」 寰宇新聞台Global News TV ｜GlobalNewsTV 24h live news",
+    "video_title": "【誰說這是科技!】美國兩黨與中美科技角力 黃仁勳不需要工程師 而是絕佳政治顧問  寰宇新聞台Global News TV ｜GlobalNewsTV 24h live news",
     "last_search": "2026-10-13T08:35:33.782071Z"
   },
   "tvbs": {
@@ -86,37 +86,37 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】俄羅斯核研究中心嚴重事故 致5死｜中國空軍多型戰機參加珠海航展全流程演練｜美國際開發署被曝介入2014烏政變｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】珠海航展開幕 八一飛行表演隊長空翱翔｜艾森科特宣佈組建以色列聯合政府｜烏總統：未獲特朗普邀請出席美G20峰會｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "Z6hMH48sw4E",
-    "status": "live",
-    "video_title": "\"이란 공격에 허 찔린 미군\"…호르무즈 해협 순식간에 '아수라장' [이슈픽] / YTN",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-06T22:06:58.381573Z"
   },
   "mbc-kr": {
-    "video_id": "vhnESdkPD64",
-    "status": "live",
-    "video_title": "때아닌 '겨울 장마' 우박 피해‥'대설'인 오늘도 비 - [LIVE] MBC 뉴스투데이 2026년 12월 07일",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-06T22:06:58.675175Z"
   },
   "sbs-kr": {
-    "video_id": "i-6IfWoaCpE",
+    "video_id": "eRth_J2zyz0",
     "status": "live",
-    "video_title": "[🔴LIVE] 정청래 전 민주당 대표 기자회견 / SBS 실시간 라이브",
-    "last_search": "2026-12-06T14:01:07.510571Z"
+    "video_title": "[🔴속보] '조희대 탄핵' 앞두고...중앙지법 연쇄 판사회의 돌입 / SBS 속보라이브",
+    "last_search": "2026-12-07T03:51:24.203457Z"
   },
   "abs-cbn": {
-    "video_id": "FVANeO1elVM",
-    "status": "live",
-    "video_title": "Gising Pilipinas | DZMM Teleradyo | ( 7 December 2026)",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-06T22:06:58.922314Z"
   },
   "gma": {
-    "video_id": "E3PX34ejk_g",
-    "status": "live",
-    "video_title": "Unang Hirit Livestream: December 7, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-06T22:06:59.174269Z"
   },
   "news5": {
@@ -126,9 +126,9 @@
     "last_search": "2026-10-08T20:17:42.946558Z"
   },
   "ptv-ph": {
-    "video_id": "1a7juxE4qkk",
-    "status": "live",
-    "video_title": "Sama-sama nating harapin ang bagong umaga dito sa Rise and Shine Pilipinas! | December 7, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-06T22:06:59.437759Z"
   },
   "bbc": {
