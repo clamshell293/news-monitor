@@ -18,10 +18,10 @@
     "last_search": "2026-12-12T03:48:29.847998Z"
   },
   "cbs": {
-    "video_id": "MzCMYABHGss",
-    "status": "live",
-    "video_title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-    "last_search": "2026-12-12T03:48:30.025001Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-14T00:14:43.806485Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "iROEmQxY3k0",
+    "video_id": "Cp_5tFxenHY",
     "status": "live",
-    "video_title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（12月13日）｜TBS NEWS DIG",
-    "last_search": "2026-12-13T08:15:08.644253Z"
+    "video_title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月14日）｜TBS NEWS DIG",
+    "last_search": "2026-12-14T00:14:44.287948Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-13T08:15:08.827226Z"
+    "last_search": "2026-12-14T00:14:44.447846Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -90,34 +90,34 @@
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "JAHwwz3UDUA",
+    "video_id": "-K_PvC9YGVc",
     "status": "live",
-    "video_title": "'전격 합류'하는 유럽 10여 개국…전쟁에 진심인 폴란드 '최후통첩' [에디터픽] / YTN",
-    "last_search": "2026-12-13T08:15:09.139337Z"
+    "video_title": "[LIVE] '대설특보', 내일까지 최고 30cm…이 시각 강원 폭설 상황 / YTN",
+    "last_search": "2026-12-14T00:14:44.719123Z"
   },
   "mbc-kr": {
-    "video_id": "tpdCHHx2xIA",
+    "video_id": "LS0QjZsy_u8",
     "status": "live",
-    "video_title": "이 대통령, 서울 공항 출발..13~19일 미주 순방..G20 정상회의·페루 정상회담 - [현장PLAY] MBC뉴스 2026년 12월 13일",
-    "last_search": "2026-12-13T08:15:09.499653Z"
+    "video_title": "이 대통령, 마이애미 도착..G20 정상회의 참석..트럼프, “이재명 대통령 만날것..우리는 좋은 관계” 한미 정상회담 가능성 [현장PLAY] MBC뉴스 2026년 12월 14일",
+    "last_search": "2026-12-14T00:14:45.050154Z"
   },
   "sbs-kr": {
-    "video_id": "pNjZ8wPkNQc",
+    "video_id": "3GdPSa0iPO8",
     "status": "live",
-    "video_title": "[🔴LIVE] \"한준호 행안부 장관 임명 요청\".. 민주당 의원들 기자회견 생중계/ SBS 실시간 라이브",
-    "last_search": "2026-12-13T08:15:09.802386Z"
+    "video_title": "[🔴LIVE] 국민의힘 최고위원회의 생중계 / SBS 실시간 라이브",
+    "last_search": "2026-12-14T00:14:45.416618Z"
   },
   "abs-cbn": {
-    "video_id": "JybGJpN4txM",
+    "video_id": "HfM40-awZaM",
     "status": "live",
-    "video_title": "LIVE: Metro Manila traffic situation and updates (Afternoon Rush Hour) | December 13, 2026",
-    "last_search": "2026-12-13T08:15:10.171092Z"
+    "video_title": "Headstart | ANC (14 December 2026)",
+    "last_search": "2026-12-14T00:14:45.661591Z"
   },
   "gma": {
-    "video_id": "4GzKfEj-3_o",
+    "video_id": "Jr0xHOjBiIg",
     "status": "live",
-    "video_title": "LIVE - Bicameral Conference Committee on 2027 budget (Dec. 13, 2026) - Day 2 | GMA News",
-    "last_search": "2026-12-13T08:15:10.423343Z"
+    "video_title": "Dobol B TV Livestream: December 14, 2026",
+    "last_search": "2026-12-14T00:14:45.920470Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-13T08:15:10.626441Z"
+    "last_search": "2026-12-14T00:14:46.065908Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
