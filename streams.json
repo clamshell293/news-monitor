@@ -12,16 +12,16 @@
     "last_search": "2026-09-27T07:06:30.655823Z"
   },
   "nbc": {
-    "video_id": "WIADwJfzc90",
+    "video_id": "YW-ZH8IGBt8",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW",
-    "last_search": "2026-12-16T05:17:29.660250Z"
+    "video_title": "LIVE: NBC News NOW - Dec. 16",
+    "last_search": "2026-12-16T16:23:07.130182Z"
   },
   "cbs": {
-    "video_id": "Zy8um6RRITs",
+    "video_id": "5VnRL7d_SHM",
     "status": "live",
     "video_title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-    "last_search": "2026-12-16T05:17:29.927083Z"
+    "last_search": "2026-12-16T16:23:07.314066Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "erWnX5Shd9I",
+    "video_id": "I0h1jkrwGgE",
     "status": "live",
-    "video_title": "【“私的訓練”で25歳自衛官死亡】高市総理「厳正に対処する」小泉防衛大臣「知らないことを隠蔽するわけない」/なぜ「格闘技イベント」と報告？陸自トップの釈明【最新ニュースまとめ】",
-    "last_search": "2026-12-16T05:17:30.344131Z"
+    "video_title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月16日）｜TBS NEWS DIG",
+    "last_search": "2026-12-16T16:23:07.813328Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-16T05:17:30.575868Z"
+    "last_search": "2026-12-16T16:23:07.935245Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -86,7 +86,7 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】習近平同美國總統特朗普舉行會晤｜美方：G20中美元首晚宴凸顯雙方關係重要性｜美國與越南及印度簽署貿易協議｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】特朗普：不支持台灣地區領導人想法和舉動｜外交部回應中日領導人G20峰會互動｜特朗普稱將就下一步對伊政策作決定｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
@@ -96,28 +96,28 @@
     "last_search": "2026-12-16T05:17:30.873225Z"
   },
   "mbc-kr": {
-    "video_id": "1XQ45o4gaPg",
+    "video_id": "FigFSQ2-hgk",
     "status": "live",
-    "video_title": "\"과거 탄핵심판처럼\" 헌재, 탄핵심리 속도? '韓탄핵' 홀로 인용 정계선 무작위 전자배당 주심 - [핫이슈PLAY] MBC뉴스 2026년 12월 15일",
-    "last_search": "2026-12-15T11:48:46.933266Z"
+    "video_title": "온통 '트럼프 판'..G20 정상 불러놓곤 \"미국이 보스\"..중·러엔 '화기애애'..공동성명은 불발 '각자도생' - [핫이슈PLAY] MBC뉴스 2026년 12월 16일",
+    "last_search": "2026-12-16T16:23:08.185421Z"
   },
   "sbs-kr": {
-    "video_id": "CRGErL5pX7w",
+    "video_id": "zA-4huJE8OM",
     "status": "live",
-    "video_title": "[🔴LIVE] '국회 조희대 탄핵소추단 구성 비판' 국민의힘 법제사법위원 기자회견 / SBS 실시간 라이브",
-    "last_search": "2026-12-16T05:17:31.230513Z"
+    "video_title": "[🔴이슈] 중국 이어 EU도 테슬라 자율주행 허용..한국은 검토중, 국토부의 심사는? / SBS 실시간 라이브",
+    "last_search": "2026-12-16T16:23:08.396485Z"
   },
   "abs-cbn": {
-    "video_id": "pfktR3SshrI",
-    "status": "live",
-    "video_title": "LIVE: Final Arguments of the Impeachment Trial of VP Sara Duterte | ABS-CBN News (December 16, 2026)",
-    "last_search": "2026-12-16T05:17:31.540531Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-16T16:23:08.526239Z"
   },
   "gma": {
-    "video_id": "AjjW-ocp6hw",
-    "status": "live",
-    "video_title": "LIVE - Final Arguments on VP Sara Duterte Impeachment Trial (Dec. 16) | GMA News Special Coverage",
-    "last_search": "2026-12-16T05:17:31.838357Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-16T16:23:08.635907Z"
   },
   "news5": {
     "video_id": "",
@@ -126,10 +126,10 @@
     "last_search": "2026-10-08T20:17:42.946558Z"
   },
   "ptv-ph": {
-    "video_id": "2MKad28wsV4",
-    "status": "live",
-    "video_title": "Balanseng balitaan at tapat na serbisyo publiko sa Sentro Balita | December 16, 2026",
-    "last_search": "2026-12-16T05:17:32.126529Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-16T16:23:08.753245Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
