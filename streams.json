@@ -14,13 +14,13 @@
   "nbc": {
     "video_id": "xjkCRAqEJ0Y",
     "status": "live",
-    "video_title": "SPECIAL REPORT: Commerce Secretary Lutnick testifies on Nvidia chip scandal | NBC News NOW",
+    "video_title": "LIVE: NBC News NOW - Dec. 17",
     "last_search": "2026-12-17T16:59:03.932837Z"
   },
   "cbs": {
-    "video_id": "vF3SVtOAAJw",
-    "status": "live",
-    "video_title": "Watch Live: Commerce Secretary Howard Lutnick testifies about AI chip exports at Senate hearing",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-17T16:59:04.165519Z"
   },
   "abc-us": {
@@ -96,9 +96,9 @@
     "last_search": "2026-12-17T16:59:04.644421Z"
   },
   "mbc-kr": {
-    "video_id": "s41UqktC8g4",
-    "status": "live",
-    "video_title": "이재명 대통령, 한-페루 확대 정상회담..방산·인프라·핵심광물 협력 논의 - [끝까지LIVE] MBC중계방송 2026년 12월 18일",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-17T16:59:04.923336Z"
   },
   "sbs-kr": {
