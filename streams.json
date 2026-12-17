@@ -14,14 +14,14 @@
   "nbc": {
     "video_id": "Mfm4BU605KA",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW - Dec. 16",
+    "video_title": "LIVE: NBC News NOW",
     "last_search": "2026-12-16T23:15:54.641037Z"
   },
   "cbs": {
-    "video_id": "5VnRL7d_SHM",
+    "video_id": "1KzQwKAYbU8",
     "status": "live",
     "video_title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-    "last_search": "2026-12-16T16:23:07.314066Z"
+    "last_search": "2026-12-17T03:39:56.559960Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,9 +36,9 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "Gwlyn3T817M",
-    "status": "live",
-    "video_title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月17日）｜TBS NEWS DIG",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-16T23:15:55.146538Z"
   },
   "ann": {
@@ -50,7 +50,7 @@
   "global": {
     "video_id": "Y8eZYHy8BDc",
     "status": "live",
-    "video_title": "【政經情勢詭】美股連兩日收黑，道瓊、那斯達克指數吐光今年漲幅；澤倫斯基稱願為終戰辭職，川普:付諸行動 寰宇新聞台Global News TV ｜GlobalNewsTV 24h live news",
+    "video_title": "【AI諜報案】川普不排除設AI安全護欄「但取決於中國」；美議員查輝達晶片流入中國，台灣列入調查! 寰宇新聞台Global News TV ｜GlobalNewsTV 24h live news",
     "last_search": "2026-10-13T08:35:33.782071Z"
   },
   "tvbs": {
@@ -86,7 +86,7 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】特朗普：不支持台灣地區領導人想法和舉動｜外交部回應中日領導人G20峰會互動｜特朗普稱將就下一步對伊政策作決定｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】習近平圓滿結束出席G20峰會返北京｜愛潑斯坦文件法案迎簽署大限 特朗普尚未明確表態｜澤連斯基拒絕赴莫斯科談判｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
@@ -96,27 +96,27 @@
     "last_search": "2026-12-16T23:15:55.835191Z"
   },
   "mbc-kr": {
-    "video_id": "FigFSQ2-hgk",
+    "video_id": "Yc-e_h1aVqA",
     "status": "live",
-    "video_title": "온통 '트럼프 판'..G20 정상 불러놓곤 \"미국이 보스\"..중·러엔 '화기애애'..공동성명은 불발 '각자도생' - [핫이슈PLAY] MBC뉴스 2026년 12월 16일",
-    "last_search": "2026-12-16T16:23:08.185421Z"
+    "video_title": "'총선 앞 정당 홍보신문 배포' 전광훈 1심 집행유예..재판부, \"통상적 방식 벗어나\" - [현장PLAY] MBC뉴스 2026년 12월 17일",
+    "last_search": "2026-12-17T03:39:56.845799Z"
   },
   "sbs-kr": {
-    "video_id": "zMRgmHZwIG8",
-    "status": "live",
-    "video_title": "[LIVE] 오늘 재판관 9명 첫 평의..\"기피 신청도 검토\" 外 SBS 모닝와이드/ 12/17(목)",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-16T23:15:56.211829Z"
   },
   "abs-cbn": {
-    "video_id": "QD34L2Bhy_0",
-    "status": "live",
-    "video_title": "Radyo Patrol Balita Ala-Siyete Gising Pilipinas| DZMM Teleradyo | (17 December 2026)",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-16T23:15:56.640052Z"
   },
   "gma": {
-    "video_id": "uXuQLFkqwCA",
-    "status": "live",
-    "video_title": "Unang Hirit Livestream: December 17, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-16T23:15:56.987019Z"
   },
   "news5": {
@@ -126,9 +126,9 @@
     "last_search": "2026-10-08T20:17:42.946558Z"
   },
   "ptv-ph": {
-    "video_id": "wQY-OHwvHew",
-    "status": "live",
-    "video_title": "Sama-sama nating harapin ang bagong umaga dito sa Rise and Shine Pilipinas! | December 17, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-16T23:15:57.329480Z"
   },
   "bbc": {
