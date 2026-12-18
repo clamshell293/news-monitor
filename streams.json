@@ -12,10 +12,10 @@
     "last_search": "2026-09-27T07:06:30.655823Z"
   },
   "nbc": {
-    "video_id": "7r0nbR3nnaA",
+    "video_id": "UcCVR3sMY24",
     "status": "live",
     "video_title": "LIVE: NBC News NOW - Dec. 18",
-    "last_search": "2026-12-18T16:30:52.591690Z"
+    "last_search": "2026-12-18T23:57:49.782664Z"
   },
   "cbs": {
     "video_id": "RJz_Fy8L36s",
@@ -108,9 +108,9 @@
     "last_search": "2026-12-18T20:51:47.499631Z"
   },
   "abs-cbn": {
-    "video_id": "vq0_fPxjKHE",
-    "status": "live",
-    "video_title": "LIVE: Misa de Gallo Day 4 | ABS-CBN News (December 19, 2026)",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-18T20:51:47.816561Z"
   },
   "gma": {
