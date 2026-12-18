@@ -14,13 +14,13 @@
   "nbc": {
     "video_id": "rUIBfI8AZxM",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW - Dec. 17",
+    "video_title": "LIVE: NBC News NOW",
     "last_search": "2026-12-17T23:59:30.048366Z"
   },
   "cbs": {
-    "video_id": "45sC9z0v4jE",
-    "status": "live",
-    "video_title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-17T23:59:30.399803Z"
   },
   "abc-us": {
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "gDEc8oknSc0",
+    "video_id": "DweJ06r4Zdg",
     "status": "live",
-    "video_title": "【“私的訓練”自衛隊員ら5人逮捕】スタンガンで感電か / 小泉大臣「責任逃れるつもりない」 /  遺族「息子が殺されたと思っている」/ 容疑者の母「罪は罪として受けなければ…」【最新ニュースまとめ】",
-    "last_search": "2026-12-17T10:38:46.363135Z"
+    "video_title": "【“私的訓練”自衛隊員ら5人逮捕】 主催者は“ひとりだけ異質” / 小泉大臣「責任逃れるつもりない」 / スタンガンで感電か/ 防衛大臣経験者から批判の声【最新ニュースまとめ】",
+    "last_search": "2026-12-18T04:01:19.144525Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -50,7 +50,7 @@
   "global": {
     "video_id": "Y8eZYHy8BDc",
     "status": "live",
-    "video_title": "【AI諜報案】川普不排除設AI安全護欄「但取決於中國」；美議員查輝達晶片流入中國，台灣列入調查! 寰宇新聞台Global News TV ｜GlobalNewsTV 24h live news",
+    "video_title": "【問題在晶片】美國商務部長盧特尼克聽證會表態調查黃仁勳；談台積電製造晶片，若中國攻台麻煩就大了! 寰宇新聞台Global News TV ｜GlobalNewsTV 24h live news",
     "last_search": "2026-10-13T08:35:33.782071Z"
   },
   "tvbs": {
@@ -86,14 +86,14 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】中國商務部：中美將落實貿易休戰延期｜莎拉成為菲律賓史上首位被定罪副總統｜特朗普否決要求公開愛潑斯坦案文件法案｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】美國國會推翻特朗普對愛潑斯坦法案否決｜中方敦促日方停止在台灣問題上挑釁越線｜梁杰財遇襲案15歲嫌犯獲保釋返家｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "qQ5z5Gtou5U",
+    "video_id": "mLLd1TrR7Mk",
     "status": "live",
-    "video_title": "'벼랑 끝'이란, 결국 칼 빼 들었다…\"미 해상 봉쇄 돌파\" 일촉즉발 [이슈픽] / YTN",
-    "last_search": "2026-12-17T16:59:04.644421Z"
+    "video_title": "아예 미국에 발도 못 붙이게 하겠다?...중국에 날아온 '초대형 폭탄' [에디터픽] / YTN",
+    "last_search": "2026-12-18T04:01:19.425392Z"
   },
   "mbc-kr": {
     "video_id": "K1PYW2reJbs",
@@ -102,21 +102,21 @@
     "last_search": "2026-12-17T23:59:30.926045Z"
   },
   "sbs-kr": {
-    "video_id": "2BQ87UZInZU",
+    "video_id": "51GFZn-eNNg",
     "status": "live",
-    "video_title": "[🔴LIVE] 한국-페루 정상회담 / SBS 실시간 라이브",
-    "last_search": "2026-12-17T16:59:05.219849Z"
+    "video_title": "[🔴속보] 조희대 측 이종석 전 헌재소장\"답변서 마무리…소추권 남용에 초점\" / SBS 실시간 속보 라이브",
+    "last_search": "2026-12-18T04:01:19.738939Z"
   },
   "abs-cbn": {
-    "video_id": "Cfw2_9aJipE",
-    "status": "live",
-    "video_title": "Tandem ng Bayan | DZMM Teleradyo | (18 December 2026)",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-17T23:59:31.283616Z"
   },
   "gma": {
-    "video_id": "jl1TcPWWhFA",
-    "status": "live",
-    "video_title": "Unang Hirit Livestream: December 18, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-17T23:59:31.663017Z"
   },
   "news5": {
@@ -126,9 +126,9 @@
     "last_search": "2026-10-08T20:17:42.946558Z"
   },
   "ptv-ph": {
-    "video_id": "WVVSjlyZtxQ",
-    "status": "live",
-    "video_title": "Sama-sama nating harapin ang bagong umaga dito sa Rise and Shine Pilipinas! | December 18, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-17T23:59:31.977024Z"
   },
   "bbc": {
