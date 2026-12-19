@@ -21,7 +21,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T09:42:08.965980Z"
+    "last_search": "2026-12-19T19:23:26.560375Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-19T09:42:09.464344Z"
+    "video_id": "B697HONqGNg",
+    "status": "live",
+    "video_title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月19日）｜TBS NEWS DIG",
+    "last_search": "2026-12-19T19:23:27.094414Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T09:42:09.620110Z"
+    "last_search": "2026-12-19T19:23:27.286588Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -96,28 +96,28 @@
     "last_search": "2026-12-19T09:42:09.867378Z"
   },
   "mbc-kr": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-19T09:42:10.191502Z"
+    "video_id": "RSnzXtlTn9c",
+    "status": "live",
+    "video_title": "\"굿바이 OZ\"..'색동날개' 접은 아시아나..통합 대한항공 출범, \"내 마일리지는?\" - [핫이슈PLAY] MBC뉴스 2026년 12월 19일",
+    "last_search": "2026-12-19T19:23:27.582789Z"
   },
   "sbs-kr": {
-    "video_id": "iQ7Rhsurbas",
+    "video_id": "ZpwbTLwBwcU",
     "status": "live",
-    "video_title": "[🔴LIVE] 장동혁, 조희대 탄핵 규탄 '대구→서울 도보행진' 참석 / SBS 실시간 라이브",
-    "last_search": "2026-12-19T09:42:10.453054Z"
+    "video_title": "[🔴LIVE] 한동훈, 조희대 탄핵 반대 '시국선언 만민공동회' 참석 / SBS 실시간 라이브",
+    "last_search": "2026-12-19T19:23:27.945907Z"
   },
   "abs-cbn": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T09:42:10.706172Z"
+    "last_search": "2026-12-19T19:23:28.118632Z"
   },
   "gma": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T09:42:10.955363Z"
+    "last_search": "2026-12-19T19:23:28.315853Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T09:42:11.083597Z"
+    "last_search": "2026-12-19T19:23:28.517656Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
