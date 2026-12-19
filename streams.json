@@ -14,7 +14,7 @@
   "nbc": {
     "video_id": "UcCVR3sMY24",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW - Dec. 18",
+    "video_title": "LIVE: NBC News NOW",
     "last_search": "2026-12-18T23:57:49.782664Z"
   },
   "cbs": {
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "KnsvFvBFrOg",
+    "video_id": "LImLH_PTLw4",
     "status": "live",
-    "video_title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月19日）｜TBS NEWS DIG",
-    "last_search": "2026-12-18T20:51:46.669884Z"
+    "video_title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（12月19日）｜TBS NEWS DIG",
+    "last_search": "2026-12-19T03:34:37.782298Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-18T20:51:46.844390Z"
+    "last_search": "2026-12-19T03:34:37.928637Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -90,10 +90,10 @@
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "UCvI6RojwHA",
+    "video_id": "REoayaa-TH4",
     "status": "live",
-    "video_title": "날씨 갑자기 혹독한 추위 '급발진'…기상청 예고 '심상치 않다' [이슈픽] / YTN",
-    "last_search": "2026-12-18T20:51:47.159180Z"
+    "video_title": "하루 만에 날씨 돌변하더니 이번엔 폭설까지...기상청 '청천벽력' 예고 [에디터픽] / YTN",
+    "last_search": "2026-12-19T03:34:38.194533Z"
   },
   "mbc-kr": {
     "video_id": "DriEZT7NGHY",
@@ -111,13 +111,13 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-18T20:51:47.816561Z"
+    "last_search": "2026-12-19T03:34:38.326262Z"
   },
   "gma": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-18T20:51:47.993106Z"
+    "last_search": "2026-12-19T03:34:38.574334Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-18T20:51:48.168799Z"
+    "last_search": "2026-12-19T03:34:38.709268Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
