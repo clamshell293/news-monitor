@@ -21,7 +21,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T19:23:26.560375Z"
+    "last_search": "2026-12-20T01:29:51.876991Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-19T19:23:27.094414Z"
+    "video_id": "mkiF0VyVpkg",
+    "status": "live",
+    "video_title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月20日）｜TBS NEWS DIG",
+    "last_search": "2026-12-20T01:29:52.162464Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T19:23:27.286588Z"
+    "last_search": "2026-12-20T01:29:52.316553Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -102,22 +102,22 @@
     "last_search": "2026-12-19T19:23:27.582789Z"
   },
   "sbs-kr": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-19T19:23:27.945907Z"
+    "video_id": "XtcHAM6V94g",
+    "status": "live",
+    "video_title": "[🔴이슈] 명품이라더니 \"메탄올 484배 검출\"..정부 '무료 감정 서비스'로 칼 들었다 / SBS 실시간 라이브",
+    "last_search": "2026-12-20T01:29:52.559873Z"
   },
   "abs-cbn": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T19:23:28.118632Z"
+    "last_search": "2026-12-20T01:29:52.719662Z"
   },
   "gma": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T19:23:28.315853Z"
+    "last_search": "2026-12-20T01:29:52.873382Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-19T19:23:28.517656Z"
+    "last_search": "2026-12-20T01:29:53.101477Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
