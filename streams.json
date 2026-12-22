@@ -14,14 +14,14 @@
   "nbc": {
     "video_id": "_pHI24HBdMQ",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW - Dec. 21",
+    "video_title": "LIVE: NBC News NOW",
     "last_search": "2026-12-21T23:19:11.026298Z"
   },
   "cbs": {
-    "video_id": "x428c8NKic8",
-    "status": "live",
-    "video_title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-    "last_search": "2026-12-21T16:22:26.335192Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-22T04:33:34.453144Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "b2ua_6eSBCQ",
+    "video_id": "BvFomymt8N0",
     "status": "live",
-    "video_title": "【“私的訓練”で自衛隊員死亡】小泉防衛大臣への報告メール明らかに/「現場にもう1人の隊員」陸上幕僚長/高額な「違約金」支払わせ「参加口外しない」誓約書も【ニュースライブ】",
-    "last_search": "2026-12-21T16:22:26.813209Z"
+    "video_title": "【国会中継･ライブ】参議院･政治改革特別委員会　衆議院の比例代表の定数削減に関する法案について審議(2026年12月22日午後1時30分～LIVE配信)｜TBS NEWS DIG",
+    "last_search": "2026-12-22T04:33:39.036189Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -50,7 +50,7 @@
   "global": {
     "video_id": "Y8eZYHy8BDc",
     "status": "live",
-    "video_title": "【「晶」天動地】美國會表決晶片出口管制案 恐引中國反制/烏軍轟炸克里米亞大橋 「多階段」作戰 「全面中斷」鐵路運輸  寰宇新聞台｜GlobalNewsTV 24h live news",
+    "video_title": "【美日動盪】美國強烈冬季風暴來襲，耶誕影響1800萬航空旅客；日本政府拍板5年4100億美元國防預算、暴增54%  寰宇新聞台｜GlobalNewsTV 24h live news",
     "last_search": "2026-10-13T08:35:33.782071Z"
   },
   "tvbs": {
@@ -86,20 +86,20 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】中方批美芯片新法 反對美濫用出口管制｜以色列稱超3700噸軍事裝備運抵港口｜歐洲對美隱瞞涉烏克蘭作戰計劃情報｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】艾森科特：與特朗普會談核心是阻止伊朗獲得核武｜英國證實邀俄方參加明年G20活動｜星艦V3助推器首獲機械臂回收｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "jvA4khaB22s",
+    "video_id": "NQYzPQom3CA",
     "status": "live",
-    "video_title": "중국 마비시킨 65년 만의 '기현상'…'눈 폭탄' 쏟아지던 한반도, 또 다시 '초비상' [이슈픽] / YTN",
-    "last_search": "2026-12-21T16:22:27.326771Z"
+    "video_title": "호남서 무려 14.2% 급락...이 대통령에 날아온 '충격 성적표' [에디터픽] / YTN",
+    "last_search": "2026-12-22T04:33:39.351813Z"
   },
   "mbc-kr": {
-    "video_id": "MTpI1d11XpU",
+    "video_id": "i5EHcDP7s3k",
     "status": "live",
-    "video_title": "GTX-A '철근 누락'..\"기둥 80개 보강\"..\"총체적 부실\"..내년 5월 삼성역 무정차 통과 - [핫이슈PLAY] MBC뉴스 2026년 12월 21일",
-    "last_search": "2026-12-21T16:22:27.631643Z"
+    "video_title": "더불어민주당 의원총회 백브리핑 - [끝까지LIVE] MBC중계방송 2026년 12월 22일",
+    "last_search": "2026-12-22T04:33:39.677043Z"
   },
   "sbs-kr": {
     "video_id": "q7N-eLC0x1A",
@@ -108,15 +108,15 @@
     "last_search": "2026-12-21T23:19:11.529076Z"
   },
   "abs-cbn": {
-    "video_id": "jhCYHTtYYA8",
-    "status": "live",
-    "video_title": "Radyo Patrol Balita Ala-Siyete Gising Pilipinas | DZMM Teleradyo | (22 December 2026)",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-21T23:19:11.770077Z"
   },
   "gma": {
-    "video_id": "PDfy_dwfcnw",
-    "status": "live",
-    "video_title": "Dobol B TV Livestream: December 22, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-21T23:19:12.051492Z"
   },
   "news5": {
@@ -126,9 +126,9 @@
     "last_search": "2026-10-08T20:17:42.946558Z"
   },
   "ptv-ph": {
-    "video_id": "eCzmNPXVxuQ",
-    "status": "live",
-    "video_title": "Sama-sama nating harapin ang bagong umaga dito sa Rise and Shine Pilipinas! | December 22, 2026",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-21T23:19:12.329827Z"
   },
   "bbc": {
