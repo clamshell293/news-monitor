@@ -12,10 +12,10 @@
     "last_search": "2026-09-27T07:06:30.655823Z"
   },
   "nbc": {
-    "video_id": "k0GEj6r44RI",
+    "video_id": "wlAikcwiWX4",
     "status": "live",
     "video_title": "LIVE: NBC News NOW - Dec. 22",
-    "last_search": "2026-12-22T12:13:38.525071Z"
+    "last_search": "2026-12-22T23:59:24.594238Z"
   },
   "cbs": {
     "video_id": "",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "ahELTHasgQw",
+    "video_id": "zmCoRIcC1Hs",
     "status": "live",
-    "video_title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月22日）｜TBS NEWS DIG",
-    "last_search": "2026-12-22T12:13:39.286095Z"
+    "video_title": "【国会中継ライブ】参議院･政治改革特別委員会　衆議院の議員定数削減法案について審議　比例代表の定数を31議席削減(2026年12月23日午前9時～LIVE配信)｜TBS NEWS DIG",
+    "last_search": "2026-12-22T23:59:25.168823Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -102,9 +102,9 @@
     "last_search": "2026-12-22T12:13:40.223172Z"
   },
   "sbs-kr": {
-    "video_id": "wryVS-OQJ0w",
-    "status": "live",
-    "video_title": "[🔴속보] 기상청 \"충남 서천 동쪽서 규모 3.6 지진 발생\" / SBS 실시간 라이브",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-22T19:42:19.021089Z"
   },
   "abs-cbn": {
