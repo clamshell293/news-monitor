@@ -14,14 +14,14 @@
   "nbc": {
     "video_id": "wlAikcwiWX4",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW - Dec. 22",
+    "video_title": "LIVE: NBC News NOW",
     "last_search": "2026-12-22T23:59:24.594238Z"
   },
   "cbs": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-22T19:42:18.547951Z"
+    "last_search": "2026-12-23T04:52:28.113270Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -32,7 +32,7 @@
   "bloomberg": {
     "video_id": "QB5BNdBFujE",
     "status": "live",
-    "video_title": "Howard Lutnick Hearing | Bloomberg Business News Live",
+    "video_title": "Bloomberg Business News Live",
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
@@ -50,14 +50,14 @@
   "global": {
     "video_id": "Y8eZYHy8BDc",
     "status": "live",
-    "video_title": "【美日動盪】美國強烈冬季風暴來襲，耶誕影響1800萬航空旅客；日本政府拍板5年4100億美元國防預算、暴增54%  寰宇新聞台｜GlobalNewsTV 24h live news",
+    "video_title": "【\"晶\"世駭俗】輝達信評遭降至AA-，評等展望為「負」，盤後重挫4.6%；川普面對晶片管制法案簽署，僅回「再看看」  寰宇新聞台｜GlobalNewsTV 24h live news",
     "last_search": "2026-10-13T08:35:33.782071Z"
   },
   "tvbs": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-22T19:42:18.734994Z"
+    "last_search": "2026-12-23T04:52:28.350529Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -86,14 +86,14 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】艾森科特會晤特朗普 冀就伊朗戰事尋求美國支持｜中方批美涉AI芯片法案損人害己｜俄官員稱英法正準備邁向對俄戰爭｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】特朗普：2028年後不再向以色列提供軍費支持｜艾森科特要求徹查內塔尼亞胡對伊打擊令｜美軍在古巴附近舉行演習｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "892POBGj1RY",
+    "video_id": "twfQw_kcYxo",
     "status": "live",
-    "video_title": "조희대 대법원장 탄핵소추 후폭풍…전국 대학생 총궐기대회 임박, 경찰 '전면 대비' [이슈픽] / YTN",
-    "last_search": "2026-12-22T12:13:39.866647Z"
+    "video_title": "기어이 안보 전략 바꾼 일본에 '격앙'...북한 \"열도 전체가 우리의 과녁에\" [에디터픽] / YTN",
+    "last_search": "2026-12-23T04:52:28.703905Z"
   },
   "mbc-kr": {
     "video_id": "wJERzwRNGmY",
@@ -102,22 +102,22 @@
     "last_search": "2026-12-22T12:13:40.223172Z"
   },
   "sbs-kr": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-22T19:42:19.021089Z"
+    "video_id": "IS339XZRkQI",
+    "status": "live",
+    "video_title": "[🔴LIVE] 국회 본회의 생중계 / SBS 실시간 라이브",
+    "last_search": "2026-12-23T04:52:29.023514Z"
   },
   "abs-cbn": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-22T19:42:19.210369Z"
+    "video_id": "PKe7ij7UgpU",
+    "status": "live",
+    "video_title": "LIVE: Congress votes on VP nominee Tito Sotto | ABS-CBN News Special Coverage (December 23, 2026)",
+    "last_search": "2026-12-23T04:52:29.363352Z"
   },
   "gma": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-22T19:42:19.394464Z"
+    "last_search": "2026-12-23T04:52:29.547767Z"
   },
   "news5": {
     "video_id": "",
@@ -126,10 +126,10 @@
     "last_search": "2026-10-08T20:17:42.946558Z"
   },
   "ptv-ph": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-22T19:42:19.567346Z"
+    "video_id": "-kqsQOv8Xds",
+    "status": "live",
+    "video_title": "Bagong Pilipinas Ngayon | December 23, 2026",
+    "last_search": "2026-12-23T04:52:29.900882Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
