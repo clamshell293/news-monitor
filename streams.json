@@ -14,14 +14,14 @@
   "nbc": {
     "video_id": "UPEbQPRHpOs",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW - Dec. 24",
+    "video_title": "LIVE: NBC News NOW",
     "last_search": "2026-12-25T02:49:08.136218Z"
   },
   "cbs": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-25T02:49:08.287393Z"
+    "last_search": "2026-12-25T09:37:05.788979Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "VRX20Usg3y0",
+    "video_id": "nmyLkVc3VeU",
     "status": "live",
-    "video_title": "【ライブ】高市総理コメント　来年度の予算案閣議決定受け　過去最大の151.7兆円に（2026年12月25日 LIVE配信）｜TBS NEWS DIG",
-    "last_search": "2026-12-25T02:49:08.782946Z"
+    "video_title": "【京成押上線 脱線事故】復旧作業は終了のめど立たず　事故現場の現在の様子　25日または26日の運転再開目指す【ニュースライブ】｜TBS NEWS DIG",
+    "last_search": "2026-12-25T09:37:06.294477Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-25T02:49:08.938695Z"
+    "last_search": "2026-12-25T09:37:06.456644Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -86,7 +86,7 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】特朗普軟化 簽署芯片出口管制法案｜俄烏聖誕停火首天 雙方互指對方違反停火｜美國平安夜遇風暴 逾五千次航班延誤｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】特朗普將評估是否軍事介入古巴｜蔣萬安連任就職期許下個四年讓台北更光榮｜港業界：聖誕市道勝去年 餐飲生意升一成｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
@@ -96,28 +96,28 @@
     "last_search": "2026-12-25T02:49:09.223742Z"
   },
   "mbc-kr": {
-    "video_id": "YPSe_uQkpPc",
+    "video_id": "38TLT57PGqU",
     "status": "live",
-    "video_title": "\"재판 다시 하라\" 헌재 결정에 대법 '충격'..\"빈집털이\" \"왜 하필 지금!\" 판사들 격앙 - [핫이슈PLAY] MBC뉴스 2026년 12월 24일",
-    "last_search": "2026-12-24T17:33:54.880087Z"
+    "video_title": "[속보] 송파 빌라 화재..주민 옥상 대피..부상자 7명으로 늘어 - [MBC뉴스속보] MBC뉴스 2026년 12월 25일",
+    "last_search": "2026-12-25T09:37:06.770773Z"
   },
   "sbs-kr": {
-    "video_id": "O2RpRNJhXJI",
+    "video_id": "G63cHm-GEM4",
     "status": "live",
-    "video_title": "[🔴이슈] 9년 넘게 이어진 법정 다툼의 마침표..\"최태원, 노소영에 9,440억 현금 지급\" / SBS 실시간 라이브",
-    "last_search": "2026-12-24T17:33:55.264781Z"
+    "video_title": "[🔴LIVE] 서울 송파구 삼전동 빌라서 불..주민들 옥상으로 대피 / SBS 실시간 라이브",
+    "last_search": "2026-12-25T09:37:07.115232Z"
   },
   "abs-cbn": {
-    "video_id": "eNPCfPF6C70",
+    "video_id": "BWLoEnfDbUc",
     "status": "live",
-    "video_title": "Kabayan | DZMM Teleradyo | (25 December 2026)",
-    "last_search": "2026-12-25T02:49:09.479829Z"
+    "video_title": "LIVE: Pope Leo XIV celebrates Christmas Day Mass at St. Peter's Basilica | December 25, 2026",
+    "last_search": "2026-12-25T09:37:07.516500Z"
   },
   "gma": {
-    "video_id": "N3fq33FKg7I",
+    "video_id": "pE0rzbiB4Ok",
     "status": "live",
-    "video_title": "Balitanghali Livestream: December 25, 2026",
-    "last_search": "2026-12-25T02:49:09.747932Z"
+    "video_title": "LIVE - Christmas Day Mass (Dec. 25, 2026) | GMA News",
+    "last_search": "2026-12-25T09:37:07.788037Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-25T02:49:09.939060Z"
+    "last_search": "2026-12-25T09:37:07.944046Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
