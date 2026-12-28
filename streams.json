@@ -21,7 +21,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-27T17:08:38.034930Z"
+    "last_search": "2026-12-28T01:45:49.473054Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2026-12-27T17:08:38.539128Z"
+    "video_id": "cNSg_bhRaOw",
+    "status": "live",
+    "video_title": "【ライブ】関文部科学大臣　辞任コメント　政治資金パーティの問題めぐり辞表提出(2026年12月28日～LIVE配信)｜TBS NEWS DIG",
+    "last_search": "2026-12-28T01:45:49.954243Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -50,14 +50,14 @@
   "global": {
     "video_id": "Y8eZYHy8BDc",
     "status": "live",
-    "video_title": "🔴Live／【俄烏聖誕停火】首日互控違規逾400起！澤倫斯基盼延長至2週遭普丁拒絕  寰宇新聞台｜GlobalNewsTV 24h live news",
+    "video_title": "🔴Live／【晶片攻防戰】川普反悔拒簽晶片管制法案 痛批危害國安；盛世再臨?輝達CPO產品正式出貨、Vera Rubin量產 寰宇新聞台｜GlobalNewsTV 24h live news",
     "last_search": "2026-10-13T08:35:33.782071Z"
   },
   "tvbs": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-27T17:08:38.764544Z"
+    "last_search": "2026-12-28T01:45:50.079773Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -90,9 +90,9 @@
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "etR6b80TSFw",
-    "status": "live",
-    "video_title": "쿠바 앞바다에 초대형 미군 군함 등장...\"정권 존립 기반 붕괴 중\" [이슈픽] / YTN",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2026-12-27T21:38:02.035967Z"
   },
   "mbc-kr": {
@@ -102,22 +102,22 @@
     "last_search": "2026-12-27T17:08:39.096403Z"
   },
   "sbs-kr": {
-    "video_id": "XstRzkH0-6o",
-    "status": "live",
-    "video_title": "[LIVE] 눈길에 상수도 시설 덮쳐..100여 가구 단수 外 SBS 모닝와이드 12/28(월)",
-    "last_search": "2026-12-27T21:38:02.229633Z"
-  },
-  "abs-cbn": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-27T17:08:39.312088Z"
+    "last_search": "2026-12-27T21:38:02.229633Z"
+  },
+  "abs-cbn": {
+    "video_id": "Rv2n5n9A3E4",
+    "status": "live",
+    "video_title": "Balitapatan | DZMM Teleradyo | (28 December 2026)",
+    "last_search": "2026-12-28T01:45:50.275276Z"
   },
   "gma": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-27T17:08:39.496012Z"
+    "last_search": "2026-12-28T01:45:50.394397Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-27T17:08:39.689065Z"
+    "last_search": "2026-12-28T01:45:50.505451Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
