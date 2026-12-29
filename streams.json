@@ -12,16 +12,16 @@
     "last_search": "2026-09-27T07:06:30.655823Z"
   },
   "nbc": {
-    "video_id": "HSplYUJSUqg",
+    "video_id": "VfsWlxA6zs0",
     "status": "live",
-    "video_title": "LIVE: NBC News NOW - Dec. 28",
-    "last_search": "2026-12-29T02:39:23.488820Z"
+    "video_title": "LIVE: NBC News NOW - Dec. 29",
+    "last_search": "2026-12-29T18:21:23.377361Z"
   },
   "cbs": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-29T10:08:59.055434Z"
+    "last_search": "2026-12-29T18:21:23.554592Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "fKsgsuhw1vk",
+    "video_id": "4P12Qd5ewtk",
     "status": "live",
-    "video_title": "【ニュースライブ】夜のニュース（Japan News Digest Live）最新情報など（12月29日）｜TBS NEWS DIG",
-    "last_search": "2026-12-29T10:08:59.425834Z"
+    "video_title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月29日）｜TBS NEWS DIG",
+    "last_search": "2026-12-29T18:21:24.008347Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -57,7 +57,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2026-12-29T10:08:59.613673Z"
+    "last_search": "2026-12-29T18:21:24.194808Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -86,14 +86,14 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】王毅：中國反對美國任意對古巴使用武力｜民主黨呼籲就美軍空襲古巴彈劾特朗普｜歐洲多國批評美國軍事打擊古巴｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】多架美軍機在古巴附近海域上空飛行｜特朗普指古巴資助美國黑人民權運動｜美軍襲古巴觸發全美逾70城反戰示威｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "RCrsi2CKDP4",
+    "video_id": "ykLXq8k92bI",
     "status": "live",
-    "video_title": "\"너네 일이나 신경 써\"…트럼프 쿠바 공격 비판에 '발끈' [YTN실시간뉴스]",
-    "last_search": "2026-12-29T10:08:59.881216Z"
+    "video_title": "쿠바 공격에 북한 '촉각'…북미회담 앞두고 복잡해진 김정은 [이슈픽] / YTN",
+    "last_search": "2026-12-29T18:21:24.490951Z"
   },
   "mbc-kr": {
     "video_id": "k4yuydmeELM",
@@ -102,22 +102,22 @@
     "last_search": "2026-12-29T10:09:00.210661Z"
   },
   "sbs-kr": {
-    "video_id": "Fsry8hG5Gok",
+    "video_id": "eohpjYF40J4",
     "status": "live",
-    "video_title": "[LIVE] SBS 8뉴스/ 12/29(화)",
-    "last_search": "2026-12-29T10:09:00.503560Z"
+    "video_title": "[🔴AI 동시통역] 유엔 안전보장이사회 긴급회의 / SBS 실시간 라이브",
+    "last_search": "2026-12-29T18:21:24.747731Z"
   },
   "abs-cbn": {
-    "video_id": "M0E3P-_-KpE",
-    "status": "live",
-    "video_title": "LIVE: Metro Manila traffic situation and updates (Evening Rush Hour) | December 29, 2026",
-    "last_search": "2026-12-29T10:09:00.728357Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-29T18:21:24.933489Z"
   },
   "gma": {
-    "video_id": "NKL730SHDCo",
-    "status": "live",
-    "video_title": "24 Oras Livestream: December 29, 2026",
-    "last_search": "2026-12-29T10:09:01.034221Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-29T18:21:25.139920Z"
   },
   "news5": {
     "video_id": "",
@@ -126,10 +126,10 @@
     "last_search": "2026-10-08T20:17:42.946558Z"
   },
   "ptv-ph": {
-    "video_id": "saLX9zxZfhI",
-    "status": "live",
-    "video_title": "NGAYON: Alamin ang mga maiinit na balita sa Ulat Bayan | December 29, 2026",
-    "last_search": "2026-12-29T10:09:01.315774Z"
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
+    "last_search": "2026-12-29T18:21:25.314555Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
