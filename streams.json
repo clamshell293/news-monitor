@@ -12,16 +12,16 @@
     "last_search": "2026-09-27T07:06:30.655823Z"
   },
   "nbc": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2027-01-01T18:36:50.974389Z"
+    "video_id": "5c2jgEqDPAc",
+    "status": "live",
+    "video_title": "LIVE: NBC News NOW",
+    "last_search": "2027-01-02T07:17:34.001190Z"
   },
   "cbs": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2027-01-01T18:36:51.149101Z"
+    "last_search": "2027-01-02T07:17:34.122959Z"
   },
   "abc-us": {
     "video_id": "KQhNZQ_Uag8",
@@ -36,10 +36,10 @@
     "last_search": "2026-09-27T07:06:31.467624Z"
   },
   "tbs": {
-    "video_id": "3KKEYhDU7sI",
+    "video_id": "CTKZbHM8lw8",
     "status": "live",
-    "video_title": "【アメリカがキューバ攻撃】トランプ氏 カストロ家はキューバを「離れることになる」/キューバ大統領「降伏は決してしない」/アメリカ国内では反対の声大きく【ニュースライブ】",
-    "last_search": "2027-01-01T10:23:29.992988Z"
+    "video_title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（1月2日）｜TBS NEWS DIG",
+    "last_search": "2027-01-02T07:17:34.416781Z"
   },
   "ann": {
     "video_id": "Pmdk2kHf-l8",
@@ -50,14 +50,14 @@
   "global": {
     "video_id": "Y8eZYHy8BDc",
     "status": "live",
-    "video_title": "🔴Live／【2027開局】川普再掀美加貿易戰 汽車關稅從25%升至35%；美股三大指數連四黑 寫逾十年最慘封關日 寰宇新聞台｜GlobalNewsTV 24h live news",
+    "video_title": "🔴Live／【美以轟伊】美以恢復對伊朗大規模作戰 川普跨年夜做決定 德黑蘭傳爆炸聲 寰宇新聞台｜GlobalNewsTV 24h live news",
     "last_search": "2026-10-13T08:35:33.782071Z"
   },
   "tvbs": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2027-01-01T18:36:51.334111Z"
+    "last_search": "2027-01-02T07:17:34.537900Z"
   },
   "setn": {
     "video_id": "w_dqgeGTlpw",
@@ -68,7 +68,7 @@
   "ebc": {
     "video_id": "V1p33hqPrUk",
     "status": "live",
-    "video_title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송",
+    "video_title": "【川普空襲伊朗】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송",
     "last_search": "2026-09-27T07:06:37.653532Z"
   },
   "cti": {
@@ -86,20 +86,20 @@
   "phoenix": {
     "video_id": "Ry--eMIjYLQ",
     "status": "live",
-    "video_title": "【鳳凰衛視#24小時直播間 】普京新年賀詞：致敬俄軍前線戰士 必將勝利｜特朗普指責伊朗不守規矩｜美國對加拿大乘用車關稅加徵至35%｜24-hour live news｜24小时直播间#鳳凰衛視",
+    "video_title": "【鳳凰衛視#24小時直播間 】特朗普宣佈對伊朗發動新一輪軍事打擊｜伊朗最高領袖穆傑塔巴所在地堡遭襲｜伊朗啟反擊行動 大規模襲美以目標｜24-hour live news｜24小时直播间#鳳凰衛視",
     "last_search": "2026-09-27T07:06:38.228866Z"
   },
   "ytn": {
-    "video_id": "8NQBhvO2DiE",
+    "video_id": "vtk9oQ-4LDM",
     "status": "live",
-    "video_title": "\"한국까지 휘말릴 가능성\"…트럼프 쿠바 공격 후폭풍? 중국군 '이상기류' [이슈픽] / YTN",
-    "last_search": "2027-01-01T18:36:51.666553Z"
+    "video_title": "새해 주말 밤사이 한반도 습격하는 '기현상'…영하 20도 한기에 눈폭탄까지 '청천벽력' [에디터픽] / YTN",
+    "last_search": "2027-01-02T07:17:34.724582Z"
   },
   "mbc-kr": {
-    "video_id": "su88gWmTs8c",
+    "video_id": "uAqXc5f9-B0",
     "status": "live",
-    "video_title": "몸싸움도 자유자재..\"저 선수 영입해!\"..테슬라, '옵티머스 3세대' 공개..AI의 '진화' - [핫이슈PLAY] MBC뉴스 2027년 01월 01일",
-    "last_search": "2027-01-01T10:23:30.458792Z"
+    "video_title": "'美 이란공격 재개' 외교부, 재외국민보호 대책회의..임웅순 장관 주재 - [현장PLAY] MBC뉴스 2027년 01월 02일",
+    "last_search": "2027-01-02T07:17:34.980703Z"
   },
   "sbs-kr": {
     "video_id": "ibr2w6XD4QY",
@@ -108,16 +108,16 @@
     "last_search": "2027-01-02T00:19:42.675245Z"
   },
   "abs-cbn": {
-    "video_id": "",
-    "status": "offline",
-    "video_title": "",
-    "last_search": "2027-01-01T18:36:51.851256Z"
+    "video_id": "LuScSonpjTE",
+    "status": "live",
+    "video_title": "LIVE: Metro Manila traffic situation and updates (Afternoon Rush Hour) | January 2, 2027",
+    "last_search": "2027-01-02T07:17:35.137976Z"
   },
   "gma": {
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2027-01-01T18:36:52.034892Z"
+    "last_search": "2027-01-02T07:17:35.254608Z"
   },
   "news5": {
     "video_id": "",
@@ -129,7 +129,7 @@
     "video_id": "",
     "status": "offline",
     "video_title": "",
-    "last_search": "2027-01-01T18:36:52.204635Z"
+    "last_search": "2027-01-02T07:17:35.371433Z"
   },
   "bbc": {
     "video_id": "-NabWfv-VdA",
