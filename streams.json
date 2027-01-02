@@ -12,9 +12,9 @@
     "last_search": "2026-09-27T07:06:30.655823Z"
   },
   "nbc": {
-    "video_id": "UnziRR1jGk8",
-    "status": "live",
-    "video_title": "LIVE: NBC News NOW - Jan. 1",
+    "video_id": "",
+    "status": "offline",
+    "video_title": "",
     "last_search": "2027-01-01T18:36:50.974389Z"
   },
   "cbs": {
@@ -102,10 +102,10 @@
     "last_search": "2027-01-01T10:23:30.458792Z"
   },
   "sbs-kr": {
-    "video_id": "VB-C4jvBqN8",
+    "video_id": "ibr2w6XD4QY",
     "status": "live",
-    "video_title": "[🔴LIVE] 미국 뉴욕 타임스퀘어 새해 카운트다운 / SBS 실시간 라이브",
-    "last_search": "2027-01-01T10:23:30.739946Z"
+    "video_title": "[🔴이슈] '고용 한파'인데 대졸 취업률 상승?..프리랜서만 늘었다 / SBS 이슈라이브",
+    "last_search": "2027-01-02T00:19:42.675245Z"
   },
   "abs-cbn": {
     "video_id": "",
